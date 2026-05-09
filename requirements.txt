@@ -1,0 +1,9 @@
+flask
+scikit-learn
+numpy
+pandas
+joblib
+groq
+python-dotenv
+apscheduler
+watchdog

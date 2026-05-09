@@ -1,0 +1,164 @@
+{
+  "questions": [
+    {
+      "language": "German",
+      "level": "beginner",
+      "question": "What does 'Hund' mean?",
+      "options": ["Cat", "Dog", "House", "Car"],
+      "answer": "Dog",
+      "explanation": "'Hund' is the German word for dog."
+    },
+    {
+      "language": "German",
+      "level": "intermediate",
+      "question": "Which article is correct: ___ Tisch (the table)?",
+      "options": ["die", "der", "das", "den"],
+      "answer": "der",
+      "explanation": "'Tisch' is masculine in German, so it uses 'der'."
+    },
+    {
+      "language": "English",
+      "level": "beginner",
+      "question": "Which sentence is correct?",
+      "options": ["She go to school.", "She goes to school.", "She going school.", "She gone school."],
+      "answer": "She goes to school.",
+      "explanation": "Third-person singular verbs take -s in present simple."
+    },
+    {
+      "language": "English",
+      "level": "intermediate",
+      "question": "Choose the correct sentence:",
+      "options": ["I have saw that movie.", "I have seen that movie.", "I have see that movie.", "I had saw that movie."],
+      "answer": "I have seen that movie.",
+      "explanation": "The present perfect uses 'have' + past participle."
+    },
+    {
+      "language": "German",
+      "level": "advanced",
+      "question": "Which sentence is correct?",
+      "options": ["Ich habe gestern ins Kino gegangen.", "Ich bin gestern ins Kino gegangen.", "Ich ging gestern ins Kino.", "Ich habe gestern ins Kino gehen."],
+      "answer": "Ich bin gestern ins Kino gegangen.",
+      "explanation": "In German, 'gehen' uses 'sein' in the perfect tense."
+    },
+    {
+      "language": "English",
+      "level": "advanced",
+      "question": "Choose the correct conditional sentence.",
+      "options": ["If I will go, I tell you.", "If I went, I would tell you.", "If I go, I would tell you.", "If I would go, I would tell you."],
+      "answer": "If I went, I would tell you.",
+      "explanation": "This is the correct second conditional form for unreal present conditions."
+    },
+    {
+      "language": "German",
+      "level": "intermediate",
+      "question": "Fill in the blank: Ich gehe ___ Schule.",
+      "options": ["zu", "in", "nach", "an"],
+      "answer": "zur",
+      "explanation": "The correct contraction for 'zu der Schule' is 'zur'."
+    },
+    {
+      "language": "English",
+      "level": "beginner",
+      "question": "What is the plural form of 'child'?",
+      "options": ["childs", "children", "childes", "child"],
+      "answer": "children",
+      "explanation": "The irregular plural of child is children."
+    },
+    {
+      "language": "German",
+      "level": "advanced",
+      "question": "Which sentence is grammatically correct?",
+      "options": ["Ich habe den Film gesehen gestern.", "Gestern habe ich den Film gesehen.", "Ich gestern habe den Film gesehen.", "Gestern gesehen habe ich den Film."],
+      "answer": "Gestern habe ich den Film gesehen.",
+      "explanation": "In German word order, the verb comes second and time expressions often appear first."
+    },
+    {
+      "language": "English",
+      "level": "intermediate",
+      "question": "Choose the correct sentence:",
+      "options": ["He must to finish his homework.", "He must finish his homework.", "He must finished his homework.", "He must finishing his homework."],
+      "answer": "He must finish his homework.",
+      "explanation": "Modals are followed by the base form of the verb."
+    },
+    {
+      "language": "German",
+      "level": "beginner",
+      "question": "What is the German word for 'apple'?",
+      "options": ["Apfel", "Birne", "Zitrone", "Banane"],
+      "answer": "Apfel",
+      "explanation": "'Apfel' means apple in German."
+    },
+    {
+      "language": "English",
+      "level": "advanced",
+      "question": "Choose the sentence with the correct phrasal verb.",
+      "options": ["She looks after the children.", "She looks up the children.", "She looks in the children.", "She looks over the children."],
+      "answer": "She looks after the children.",
+      "explanation": "'Look after' means to take care of someone."
+    },
+    {
+      "language": "German",
+      "level": "intermediate",
+      "question": "Which word means 'because'?",
+      "options": ["obwohl", "während", "weil", "denn"],
+      "answer": "weil",
+      "explanation": "'Weil' means because and introduces a subordinate clause."
+    },
+    {
+      "language": "English",
+      "level": "beginner",
+      "question": "Which object pronoun completes the sentence? 'She gave ___ the book.'",
+      "options": ["I", "me", "my", "mine"],
+      "answer": "me",
+      "explanation": "'Me' is the correct object pronoun."
+    },
+    {
+      "language": "German",
+      "level": "intermediate",
+      "question": "Choose the correct translation: 'I am reading a book.'",
+      "options": ["Ich lese ein Buch.", "Ich lese einen Buch.", "Ich liest ein Buch.", "Ich lesen ein Buch."],
+      "answer": "Ich lese ein Buch.",
+      "explanation": "The verb must agree with the subject: 'Ich lese'."
+    },
+    {
+      "language": "English",
+      "level": "advanced",
+      "question": "Which sentence uses the passive voice correctly?",
+      "options": ["The book was written by her.", "The book wrote by her.", "The book is writing by her.", "The book has wrote by her."],
+      "answer": "The book was written by her.",
+      "explanation": "Passive voice uses 'was' + past participle."
+    },
+    {
+      "language": "German",
+      "level": "beginner",
+      "question": "Which translation is correct? 'Good morning'",
+      "options": ["Guten Morgen", "Gute Morgen", "Guten Morgenen", "Gut Morgen"],
+      "answer": "Guten Morgen",
+      "explanation": "'Guten Morgen' is the correct German greeting."
+    },
+    {
+      "language": "English",
+      "level": "intermediate",
+      "question": "Choose the correct comparative form:",
+      "options": ["more funner", "more fun", "funner", "most fun"],
+      "answer": "more fun",
+      "explanation": "The comparative of fun is more fun."
+    },
+    {
+      "language": "German",
+      "level": "advanced",
+      "question": "What is the correct past participle of 'sehen'?",
+      "options": ["gesehen", "gesehenen", "gesahen", "gesieht"],
+      "answer": "gesehen",
+      "explanation": "The past participle of sehen is gesehen."
+    },
+    {
+      "language": "English",
+      "level": "advanced",
+      "question": "Which sentence uses the subjunctive mood correctly?",
+      "options": ["If I were rich, I would travel.", "If I was rich, I would travel.", "If I be rich, I would travel.", "If I am rich, I would travel."],
+      "answer": "If I were rich, I would travel.",
+      "explanation": "The subjunctive uses 'were' for hypothetical situations."
+    }
+  ]
+}

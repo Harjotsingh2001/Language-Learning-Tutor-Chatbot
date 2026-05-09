@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Language Tutor</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <h1>Language Tutor</h1>
+        <p>Practice quizzes, grammar checks, and lessons.</p>
+        <div class="powered-badge">Powered by LLaMA 3 · Groq</div>
+      </div>
+      <div class="language-selector">
+        <label for="language">Language</label>
+        <select id="language">
+          <option>German</option>
+          <option selected>English</option>
+          <option>French</option>
+          <option>Spanish</option>
+          <option>Italian</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="chat-panel">
+        <div id="chatWindow" class="chat-window"></div>
+        <div id="typingIndicator" class="typing-indicator hidden">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="quick-actions">
+          <button id="quizBtn">Quiz me</button>
+          <button id="checkBtn">Check my sentence</button>
+          <button id="teachBtn">Teach me something</button>
+        </div>
+        <div class="input-row">
+          <input id="userInput" type="text" placeholder="Type your message..." autocomplete="off" />
+          <button id="sendBtn">Send</button>
+        </div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="status-card">
+          <h2>Current Skill</h2>
+          <p id="skillLevel">beginner</p>
+        </div>
+        <div class="status-card">
+          <h2>Quiz Progress</h2>
+          <p>Correct: <span id="correctCount">0</span></p>
+          <p>Wrong: <span id="wrongCount">0</span></p>
+        </div>
+        <div class="status-card">
+          <h2>How to use</h2>
+          <ul>
+            <li>Use quick actions for quiz, grammar, or lessons.</li>
+            <li>Answer quiz questions in the chat.</li>
+            <li>Grammar checks respond with confidence scores.</li>
+          </ul>
+        </div>
+        <div class="status-card">
+          <h2>Model Info</h2>
+          <p>Model: Llama 3.3 70B (via Groq)</p>
+          <p>Speed: ~400 tokens/sec</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    const chatWindow = document.getElementById("chatWindow");
+    const userInput = document.getElementById("userInput");
+    const sendBtn = document.getElementById("sendBtn");
+    const quizBtn = document.getElementById("quizBtn");
+    const checkBtn = document.getElementById("checkBtn");
+    const teachBtn = document.getElementById("teachBtn");
+    const languageSelect = document.getElementById("language");
+    const skillLevelLabel = document.getElementById("skillLevel");
+    const correctCountLabel = document.getElementById("correctCount");
+    const wrongCountLabel = document.getElementById("wrongCount");
+    const typingIndicator = document.getElementById("typingIndicator");
+
+    let sessionState = {
+      skill_level: "beginner",
+      num_correct: 0,
+      num_wrong: 0,
+      num_beginner_correct: 0,
+      num_intermediate_correct: 0,
+      num_advanced_correct: 0,
+      avg_response_time_seconds: 10.0,
+      question_count: 0,
+      mode: null,
+      pending_question: null,
+      last_question_time: null,
+    };
+
+    function addMessage(content, sender, mlInfo = "") {
+      const bubble = document.createElement("div");
+      bubble.className = `message ${sender}`;
+      bubble.innerHTML = `<div class="message-text">${content.replace(/\n/g, "<br>")}</div>`;
+      if (mlInfo) {
+        const badge = document.createElement("div");
+        badge.className = "message-badge";
+        badge.textContent = mlInfo;
+        bubble.appendChild(badge);
+      }
+      chatWindow.appendChild(bubble);
+      chatWindow.scrollTop = chatWindow.scrollHeight;
+    }
+
+    function setTyping(active) {
+      typingIndicator.classList.toggle("hidden", !active);
+    }
+
+    function updateStatus() {
+      skillLevelLabel.textContent = sessionState.skill_level;
+      correctCountLabel.textContent = sessionState.num_correct;
+      wrongCountLabel.textContent = sessionState.num_wrong;
+    }
+
+    async function sendMessage(message) {
+      if (!message.trim()) return;
+      addMessage(message, "user");
+      userInput.value = "";
+      setTyping(true);
+
+      const payload = {
+        message,
+        language: languageSelect.value,
+        session: sessionState,
+      };
+
+      try {
+        const res = await fetch("/chat", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await res.json();
+        addMessage(data.reply, "bot", data.ml_info);
+        sessionState = data.session;
+        updateStatus();
+      } catch (err) {
+        addMessage("Sorry, I couldn't connect to the tutor. Try again.", "bot", "Error");
+      } finally {
+        setTyping(false);
+      }
+    }
+
+    sendBtn.addEventListener("click", () => sendMessage(userInput.value));
+    userInput.addEventListener("keydown", (event) => {
+      if (event.key === "Enter") {
+        event.preventDefault();
+        sendMessage(userInput.value);
+      }
+    });
+
+    quizBtn.addEventListener("click", () => {
+      if (userInput.value.trim()) {
+        sendMessage(`quiz ${userInput.value}`);
+      } else {
+        sendMessage("quiz");
+      }
+    });
+
+    checkBtn.addEventListener("click", () => {
+      if (userInput.value.trim()) {
+        sendMessage(`check: ${userInput.value}`);
+      } else {
+        sendMessage("check: ");
+      }
+    });
+
+    teachBtn.addEventListener("click", () => {
+      if (userInput.value.trim()) {
+        sendMessage(userInput.value);
+      } else {
+        sendMessage("Teach me something.");
+      }
+    });
+
+    updateStatus();
+  </script>
+</body>
+</html>

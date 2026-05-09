@@ -1,0 +1,201 @@
+sentence,label
+She goes to school every day.,1
+He has finished his homework.,1
+They are playing in the park.,1
+I drink coffee in the morning.,1
+We will visit the museum tomorrow.,1
+The cat is sleeping on the sofa.,1
+She enjoys reading books.,1
+His sister works at a hospital.,1
+My friend lives in Berlin.,1
+The dogs chased the ball.,1
+I am learning German.,1
+The children are eating lunch.,1
+This car is very fast.,1
+I have seen that movie before.,1
+We always celebrate birthdays together.,1
+The weather is nice today.,1
+He does not like broccoli.,1
+They were excited about the trip.,1
+She speaks English and German.,1
+The teacher explains the grammar clearly.,1
+She has already finished her work.,1
+He studies computer science at university.,1
+They traveled to France last year.,1
+I need to buy some groceries.,1
+The sun rises in the east.,1
+She always helps her brother.,1
+The library opens at nine o'clock.,1
+He wrote a letter to his friend.,1
+We watched a movie last night.,1
+The flowers smell wonderful.,1
+I feel much better today.,1
+The museum exhibits many old paintings.,1
+He enjoys watching science documentaries.,1
+We often have dinner together.,1
+The train leaves in ten minutes.,1
+I can't find my keys.,1
+She has been working all morning.,1
+They finished their project successfully.,1
+The children are waiting for their parents.,1
+The coffee is too hot to drink.,1
+He bought a new pair of shoes.,1
+We visited the museum yesterday.,1
+I go to the gym twice a week.,1
+She has three brothers.,1
+She is looking for her book.,1
+I often take the bus to work.,1
+He needs more time to finish.,1
+The bird flew over the tree.,1
+The cake was baked fresh this morning.,1
+She prepares her presentation carefully.,1
+She go to school every day.,0
+He have finished his homework.,0
+They is playing in the park.,0
+I drinks coffee in the morning.,0
+We will visits the museum tomorrow.,0
+The cat are sleeping on the sofa.,0
+She enjoy reading books.,0
+His sister work at a hospital.,0
+My friend live in Berlin.,0
+The dogs chases the ball.,0
+I am learn German.,0
+The children is eating lunch.,0
+This car are very fast.,0
+I have saw that movie before.,0
+We always celebrates birthdays together.,0
+The weather are nice today.,0
+He do not like broccoli.,0
+They was excited about the trip.,0
+She speak English and German.,0
+The teacher explain the grammar clearly.,0
+She has already finish her work.,0
+He study computer science at university.,0
+They traveled to France last years.,0
+I need to buys some groceries.,0
+The sun rise in the east.,0
+She always help her brother.,0
+The library open at nine o'clock.,0
+He wrote a letter to his friends.,0
+We watched a movie last night.,0
+The flowers smells wonderful.,0
+I feel much better today.,0
+The museum exhibits many old paintings.,0
+He enjoy watching science documentaries.,0
+We often have dinner together.,0
+The train leave in ten minutes.,0
+I can't find my keys.,0
+She has been work all morning.,0
+They finished their project successful.,0
+The children is waiting for their parents.,0
+The coffee is too hot to drinks.,0
+He bought a new pair of shoe.,0
+We visited the museum yesterday.,0
+I go to the gym twice a weeks.,0
+She has three brother.,0
+She is looking for her book.,0
+I often take the bus to works.,0
+He needs more time to finish.,0
+The bird flew over the trees.,0
+The cake was baked fresh this morning.,0
+She go to school every day.,0
+Ich gehe in die Schule.,1
+Das Buch liegt auf dem Tisch.,1
+Wir wohnen in einer kleinen Stadt.,1
+Er hat gestern Fußball gespielt.,1
+Sie kauft frisches Brot.,1
+Die Kinder spielen im Garten.,1
+Ich trinke jeden Morgen Kaffee.,1
+Der Hund schläft auf dem Sofa.,1
+Meine Schwester arbeitet im Krankenhaus.,1
+Wir fahren morgen nach Hamburg.,1
+Der Film war sehr spannend.,1
+Ich habe das Geschenk bekommen.,1
+Das Wetter ist heute schön.,1
+Er spricht Englisch und Deutsch.,1
+Meine Freunde kommen am Wochenende.,1
+Die Schule beginnt um acht Uhr.,1
+Ich lerne Deutsch jeden Tag.,1
+Das Essen schmeckt gut.,1
+Sie liest gerne Bücher.,1
+Wir feiern Geburtstag zusammen.,1
+Ich habe eine Tasse Tee getrunken.,1
+Sie haben ein neues Auto gekauft.,1
+Der Zug kommt pünktlich an.,1
+Wir essen heute Abend Pasta.,1
+Er liest die Zeitung jeden Morgen.,1
+Das Kind malt ein Bild.,1
+Sie besucht ihre Großeltern am Sonntag.,1
+"Ich bin müde, aber glücklich.",1
+Der Hund bellt laut.,1
+Wir machen morgen einen Spaziergang.,1
+Die Kinder spielen Fußball im Hof.,1
+Sie hat eine schöne Stimme.,1
+Er kocht gerne italienisches Essen.,1
+Ich höre gern Musik.,1
+Das Haus ist sehr groß.,1
+Sie lernt seit einem Jahr Deutsch.,1
+Wir fahren in den Urlaub.,1
+Er arbeitet von neun bis fünf Uhr.,1
+Das Konzert beginnt um halb acht.,1
+"Sie geht spazieren, weil das Wetter schön ist.",1
+Ich habe meine Freundin lange nicht gesehen.,1
+Der Arzt erklärt die Behandlung.,1
+Wir sprechen oft miteinander.,1
+Er fährt gerne in die Berge.,1
+Sie tanzt sehr elegant.,1
+Ich trinke Wasser nach dem Training.,1
+Das Handy liegt auf dem Schreibtisch.,1
+Wir haben den Film genossen.,1
+Die Uhr hängt an der Wand.,1
+Ich gehe in die Schule.,1
+Ich gehen in die Schule.,0
+Das Buch liegt auf der Tisch.,0
+Wir wohne in einer kleinen Stadt.,0
+Er hat gestern Fußball spielen.,0
+Sie kauft frisches Brote.,0
+Die Kinder spielt im Garten.,0
+Ich trink jeden Morgen Kaffee.,0
+Der Hund schläft auf die Sofa.,0
+Meine Schwester arbeitet im Krankenhauses.,0
+Wir fahren morgen nach Hamburgs.,0
+Der Film war sehr spannendes.,0
+Ich habe das Geschenk bekomm.,0
+Das Wetter ist heute schönes.,0
+Er spricht Englisch und Deutsches.,0
+Meine Freunde kommt am Wochenende.,0
+Die Schule beginnt um acht Uhres.,0
+Ich lernen Deutsch jeden Tag.,0
+Das Essen schmeckt gutes.,0
+Sie lese gerne Bücher.,0
+Wir feiern Geburtstag zusammenes.,0
+Ich habe eine Tasse Tee trinken.,0
+Sie haben ein neues Auto kauft.,0
+Der Zug kommt pünktliche an.,0
+Wir essen heute Abend Pastas.,0
+Er liest die Zeitung jeden Morgens.,0
+Das Kind malt ein Bilde.,0
+Sie besucht ihre Großeltern am Sonntags.,0
+"Ich bin müde, aber glückliches.",0
+Der Hund bell laut.,0
+Wir machen morgen einen Spazierganges.,0
+Die Kinder spielen Fußball im Hofe.,0
+Sie hat eine schöne Stimmen.,0
+Er kocht gerne italienisches Essens.,0
+Ich höre gern Musics.,0
+Das Haus ist sehr großes.,0
+Sie lernt seit einem Jahr Deutsches.,0
+Wir fahren in den Urlaubes.,0
+Er arbeitet von neun bis fünf Uhrens.,0
+Das Konzert beginnt um halb achte.,0
+"Sie geht spazieren, weil das Wetter schön istes.",0
+Ich habe meine Freundin lange nicht gesehenes.,0
+Der Arzt erklärt die Behandlungen.,0
+Wir sprechen oft miteinanderes.,0
+Er fährt gerne in die Berges.,0
+Sie tanzt sehr elegante.,0
+Ich trinke Wasser nach dem Traininges.,0
+Das Handy liegt auf dem Schreibtisches.,0
+Wir haben den Film genossenes.,0
+Die Uhr hängt an der Wande.,0
+Ich gehen in die Schule.,0
